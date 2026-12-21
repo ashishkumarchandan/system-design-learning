@@ -1,0 +1,5 @@
+CREATE TABLE tickets (
+    id BIGINT PRIMARY KEY,
+    title VARCHAR(200) NOT NULL,
+    status VARCHAR(30) NOT NULL
+);
