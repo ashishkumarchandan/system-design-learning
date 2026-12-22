@@ -1,0 +1,9 @@
+target/
+local/
+*.p12
+*.jks
+*.key
+*.pem
+*.crt
+*.cer
+.env
