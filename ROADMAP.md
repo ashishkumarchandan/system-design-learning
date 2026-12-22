@@ -5,7 +5,7 @@
 | Session | Focus | Output |
 |---|---|---|
 | [Day 1](week-01-foundations/day-01-networking/README.md) | Networking foundations (HLD prerequisite) | Trace browser → server → database; run two labs |
-| Day 2 | TCP, UDP, HTTP and TLS | Explain transport, encryption and an HTTP exchange |
+| [Day 2](week-01-foundations/day-02-transport-http-tls/README.md) | TCP, UDP, HTTP and TLS | Explain transport, encryption and an HTTP exchange |
 
 Later study covers architecture, Java LLD, SOLID, patterns, concurrency, distributed systems, storage, scalability, reliability and end-to-end projects. The detailed sequence remains in the curriculum; this repo tracks completed learning rather than pre-filling unfinished lessons.
 
